@@ -1,0 +1,185 @@
+Order_ID,Order_Date,Product,Category,Unit_Price,Units,Discount,Region,Payment_Method,Member,Customer_Age,Rating,Shipping_Days
+S1000,2026-10-07,Binder,Paper,5.0,3,0.0,East,Cash,No,52.0,2.0,1
+S1001,2026-12-20,Calculator,Electronics,18.0,5,0.2,west ,Cash,Yes,59.0,2.0,6
+S1002,2026-09-21,Notebook,Paper,4.5,2,0.2,South,Card,Yes,42.0,3.0,5
+S1003,2026-09-23,Markers,Art,6.5,5,0.1,North,Online,No,48.0,5.0,8
+S1004,2026-10-01,Backpack,Bags,32.0,2,0.0,west ,Card,No,20.0,1.0,8
+S1005,2026-12-23,Water Bottle,Accessories,12.0,6,0.05,South,Online,No,63.0,,4
+S1006,2026-09-30,Notebook,Paper,4.5,1,0.0,East,Cash,Yes,33.0,2.0,5
+S1007,2026-12-04,Backpack,Bags,32.0,6,0.0,north,Card,No,65.0,2.0,3
+S1008,2026-11-09,Markers,Art,6.5,5,0.0,East,Online,Yes,22.0,2.0,1
+S1009,2026-11-16,Backpack,Bags,32.0,2,0.0,East,Online,No,53.0,1.0,1
+S1010,2026-09-10,Binder,Paper,5.0,5,0.1,West,Card,Yes,53.0,2.0,1
+S1011,2026-11-19,Binder,Paper,5.0,4,0.0,North,Cash,No,56.0,1.0,8
+S1012,2026-09-09,Markers,Art,6.5,3,0.0,West,Card,No,,5.0,4
+S1013,2026-11-05,Laptop Sleeve,Accessories,22.0,5,0.1,west ,Card,No,64.0,4.0,1
+S1014,2026-12-04,Markers,Art,6.5,5,0.1,west ,Card,Yes,35.0,4.0,3
+S1015,2026-12-20,Calculator,Electronics,18.0,1,0.1, EAST ,Cash,No,51.0,5.0,8
+S1016,2026-12-28,Binder,Paper,5.0,2,0.1,north,Online,No,19.0,1.0,6
+S1017,2026-09-28,Markers,Art,6.5,-2,0.2,South,Cash,Yes,46.0,2.0,3
+S1018,2026-12-02,Notebook,Paper,4.5,3,0.05,west ,Cash,Yes,28.0,5.0,3
+S1019,2026-11-11,Backpack,Bags,32.0,2,0.1,North,Online,Yes,41.0,5.0,8
+S1020,2026-11-28,Calculator,Electronics,18.0,4,0.0,north,Card,Yes,52.0,2.0,4
+S1021,2026-12-07,Laptop Sleeve,Accessories,22.0,1,0.0, EAST ,Online,No,41.0,2.0,2
+S1022,2026-10-27,Markers,Art,6.5,6,0.1,West,Card,No,18.0,,6
+S1023,2026-09-17,Laptop Sleeve,Accessories,22.0,4,0.0,West,Card,Yes,47.0,4.0,2
+S1024,2026-12-04,Backpack,Bags,32.0,1,0.1, EAST ,Card,Yes,33.0,4.0,6
+S1025,2026-11-13,Markers,Art,6.5,3,0.05,west ,Cash,Yes,46.0,1.0,7
+S1026,2026-09-17,Planner,Paper,8.0,5,0.0,North,Online,No,50.0,4.0,5
+S1027,2026-10-19,Binder,Paper,5.0,4,0.0,West,Online,Yes,15.0,4.0,4
+S1028,2026-09-18,Notebook,Paper,4.5,4,0.05,East,Card,No,29.0,2.0,5
+S1029,2026-12-01,Planner,Paper,8.0,4,0.1,South,Cash,Yes,22.0,1.0,4
+S1030,2026-10-11,Markers,Art,6.5,1,0.1,west ,Online,Yes,50.0,2.0,5
+S1031,2026-09-09,Binder,Paper,5.0,3,0.0,North,Online,No,36.0,3.0,2
+S1032,2026-10-05,Markers,Art,6.5,3,0.0,East,Card,Yes,20.0,3.0,7
+S1033,2026-11-12,Water Bottle,Accessories,12.0,6,0.05,East,Cash,No,29.0,2.0,2
+S1034,2026-11-10,Water Bottle,Accessories,12.0,4,0.0,South,Cash,No,63.0,3.0,3
+S1035,2026-12-12,Backpack,Bags,32.0,2,0.0,north,Card,Yes,49.0,4.0,7
+S1036,2026-10-14,Calculator,Electronics,18.0,6,0.05,north,Online,No,35.0,5.0,5
+S1037,2026-11-15,Backpack,Bags,32.0,2,0.0,North,Cash,No,65.0,5.0,5
+S1038,2026-12-23,Calculator,Electronics,18.0,6,0.0,South,Cash,Yes,49.0,4.0,6
+S1039,2026-10-09,Calculator,Electronics,18.0,3,0.0,East,Cash,Yes,28.0,2.0,7
+S1040,2026-09-04,Binder,Paper,5.0,6,0.0,west ,Card,Yes,23.0,2.0,1
+S1041,2026-11-18,Planner,Paper,8.0,5,0.1,East,Online,No,,5.0,3
+S1042,2026-11-12,Notebook,Paper,4.5,5,0.05,East,Cash,Yes,30.0,2.0,6
+S1043,2026-10-11,Water Bottle,Accessories,12.0,4,0.1,north,Cash,No,33.0,3.0,4
+S1044,2026-11-07,Backpack,Bags,32.0,1,0.1, EAST ,Cash,Yes,27.0,5.0,4
+S1045,2026-11-20,Markers,Art,6.5,2,0.0,South,Card,No,51.0,2.0,8
+S1046,2026-12-08,Binder,Paper,5.0,6,0.0,north,Cash,No,22.0,4.0,8
+S1047,2026-09-16,Notebook,Paper,4.5,5,0.05,west ,Online,Yes,19.0,2.0,8
+S1048,2026-10-27,Water Bottle,Accessories,12.0,3,0.0,west ,Online,No,44.0,2.0,1
+S1049,2026-10-04,Water Bottle,Accessories,12.0,5,0.0,East,Cash,No,46.0,1.0,5
+S1050,2026-10-11,Laptop Sleeve,Accessories,22.0,4,0.1, EAST ,Online,Yes,47.0,5.0,2
+S1051,2026-09-04,Backpack,Bags,32.0,5,0.1, EAST ,Cash,Yes,41.0,1.0,6
+S1052,2026-10-21,Calculator,Electronics,18.0,4,0.0,South,Card,No,27.0,5.0,2
+S1053,2026-09-11,Calculator,Electronics,18.0,1,0.1, EAST ,Online,No,57.0,5.0,1
+S1054,2026-12-21,Water Bottle,Accessories,12.0,3,0.05,west ,Online,No,64.0,1.0,6
+S1055,2026-11-06,Planner,Paper,8.0,2,0.1,west ,Online,No,21.0,1.0,3
+S1056,2026-10-21,Backpack,Bags,32.0,6,0.0,west ,Card,Yes,30.0,5.0,8
+S1057,2026-09-28,Water Bottle,Accessories,12.0,6,0.0,South,Online,No,41.0,4.0,5
+S1058,2026-12-22,Markers,Art,6.5,2,0.1,West,Card,Yes,36.0,3.0,1
+S1059,2026-11-01,Backpack,Bags,32.0,6,0.1, EAST ,Online,No,59.0,4.0,4
+S1060,2026-12-28,Laptop Sleeve,Accessories,22.0,2,0.0,North,Card,No,64.0,4.0,7
+S1061,2026-11-19,Calculator,Electronics,18.0,2,0.1,South,Online,No,50.0,3.0,3
+S1062,2026-12-29,Laptop Sleeve,Accessories,22.0,2,0.0,South,Cash,Yes,35.0,4.0,6
+S1063,2026-12-15,Binder,Paper,5.0,4,0.1,East,Online,No,23.0,3.0,6
+S1064,2026-11-29,Laptop Sleeve,Accessories,22.0,2,0.1,North,Online,No,53.0,1.0,3
+S1065,2026-10-13,Binder,Paper,5.0,2,0.0,South,Cash,No,58.0,1.0,2
+S1066,2026-12-03,Planner,Paper,8.0,5,0.1,west ,Cash,Yes,64.0,4.0,6
+S1067,2026-10-09,Planner,Paper,8.0,3,0.0,West,Cash,Yes,26.0,1.0,8
+S1068,2026-12-13,Calculator,Electronics,18.0,5,0.2, EAST ,Cash,Yes,46.0,1.0,4
+S1069,2026-10-08,Backpack,Bags,32.0,1,0.2,North,Card,No,18.0,4.0,2
+S1070,2026-09-10,Water Bottle,Accessories,12.0,1,0.1,North,Cash,No,63.0,1.0,5
+S1071,2026-09-15,Laptop Sleeve,Accessories,22.0,2,0.1,west ,Card,Yes,19.0,5.0,6
+S1072,2026-10-25,Binder,Paper,5.0,3,0.0,west ,Card,No,55.0,2.0,5
+S1073,2026-11-19,Planner,Paper,8.0,2,0.05,North,Cash,Yes,54.0,3.0,4
+S1074,2026-10-05,Planner,Paper,8.0,3,0.1,South,Cash,No,38.0,3.0,2
+S1075,2026-12-08,Water Bottle,Accessories,12.0,6,0.05,West,Card,No,57.0,2.0,6
+S1076,2026-10-01,Water Bottle,Accessories,12.0,3,0.05,north,Online,No,18.0,4.0,5
+S1077,2026-10-27,Laptop Sleeve,Accessories,22.0,4,0.0, EAST ,Card,No,59.0,5.0,4
+S1078,2026-10-11,Notebook,Paper,4.5,5,0.0,North,Cash,Yes,33.0,2.0,6
+S1079,2026-11-06,Backpack,Bags,32.0,2,0.1,North,Online,Yes,53.0,,3
+S1080,2026-09-23,Water Bottle,Accessories,12.0,1,0.0,North,Card,No,21.0,4.0,2
+S1081,2026-12-25,Markers,Art,6.5,3,0.1,north,Online,No,60.0,3.0,6
+S1082,2026-12-21,Water Bottle,Accessories,12.0,4,0.0,West,Cash,No,22.0,3.0,3
+S1083,2026-11-23,Backpack,Bags,32.0,-2,0.0,West,Card,No,62.0,5.0,8
+S1084,2026-11-03,Notebook,Paper,4.5,1,0.0,South,Online,Yes,30.0,2.0,3
+S1085,2026-11-29,Backpack,Bags,32.0,4,0.05, EAST ,Card,No,42.0,3.0,6
+S1086,2026-10-27,Notebook,Paper,4.5,6,0.0,west ,Card,Yes,50.0,5.0,2
+S1087,2026-12-16,Markers,Art,6.5,4,0.0,north,Cash,No,47.0,2.0,1
+S1088,2026-09-08,Water Bottle,Accessories,12.0,6,0.0,west ,Card,No,43.0,5.0,8
+S1089,2026-09-26,Calculator,Electronics,18.0,3,0.05, EAST ,Cash,Yes,63.0,2.0,1
+S1090,2026-10-25,Planner,Paper,8.0,3,0.05,North,Card,Yes,45.0,4.0,1
+S1091,2026-11-18,Water Bottle,Accessories,12.0,2,0.0, EAST ,Cash,Yes,41.0,3.0,2
+S1092,2026-11-24,Water Bottle,Accessories,12.0,4,0.1,north,Online,Yes,,4.0,1
+S1093,2026-11-26,Planner,Paper,8.0,4,0.1,north,Card,Yes,27.0,5.0,3
+S1094,2026-12-22,Markers,Art,6.5,1,0.2,South,Cash,No,38.0,1.0,7
+S1095,2026-12-11,Calculator,Electronics,18.0,6,0.0,East,Online,Yes,62.0,4.0,2
+S1096,2026-12-19,Calculator,Electronics,18.0,1,0.1,East,Card,No,41.0,3.0,8
+S1097,2026-10-12,Markers,Art,6.5,4,0.0,North,Card,Yes,17.0,2.0,8
+S1098,2026-11-23,Laptop Sleeve,Accessories,22.0,2,0.2,East,Cash,No,25.0,4.0,4
+S1099,2026-11-22,Planner,Paper,8.0,6,0.0,South,Cash,Yes,44.0,2.0,3
+S1100,2026-11-12,Water Bottle,Accessories,12.0,4,0.0,West,Card,Yes,22.0,1.0,1
+S1101,2026-11-12,Planner,Paper,8.0,1,0.0,west ,Cash,Yes,62.0,4.0,4
+S1102,2026-11-03,Notebook,Paper,4.5,1,0.1, EAST ,Online,No,25.0,5.0,5
+S1103,2026-10-20,Backpack,Bags,32.0,2,0.05,South,Cash,Yes,52.0,4.0,2
+S1104,2026-09-17,Backpack,Bags,32.0,5,0.2,north,Card,No,53.0,2.0,8
+S1105,2026-09-13,Water Bottle,Accessories,12.0,6,0.0,west ,Online,No,45.0,1.0,3
+S1106,2026-09-01,Markers,Art,6.5,4,0.1,west ,Card,No,44.0,2.0,5
+S1107,2026-10-13,Water Bottle,Accessories,12.0,4,0.0,East,Card,No,39.0,3.0,5
+S1108,2026-10-15,Binder,Paper,5.0,4,0.0,East,Online,No,25.0,2.0,6
+S1109,2026-12-25,Water Bottle,Accessories,12.0,3,0.05,North,Card,No,28.0,4.0,4
+S1110,2026-09-30,Notebook,Paper,4.5,4,0.0, EAST ,Online,No,38.0,2.0,7
+S1111,2026-09-26,Markers,Art,6.5,3,0.05,East,Card,No,43.0,1.0,1
+S1112,2026-09-06,Binder,Paper,5.0,3,0.0,East,Card,Yes,59.0,4.0,6
+S1113,2026-09-14,Planner,Paper,8.0,2,0.0,East,Online,No,52.0,4.0,6
+S1114,2026-11-18,Laptop Sleeve,Accessories,22.0,5,0.0,North,Cash,Yes,65.0,,7
+S1115,2026-10-15,Water Bottle,Accessories,12.0,5,0.0,North,Cash,Yes,43.0,1.0,8
+S1116,2026-11-14,Binder,Paper,5.0,5,0.0,north,Card,No,37.0,5.0,8
+S1117,2026-09-13,Notebook,Paper,4.5,3,0.2,West,Online,No,54.0,1.0,2
+S1118,2026-12-01,Notebook,Paper,4.5,3,0.05,East,Cash,Yes,39.0,5.0,3
+S1119,2026-10-03,Binder,Paper,5.0,3,0.0, EAST ,Card,No,64.0,3.0,2
+S1120,2026-09-08,Binder,Paper,5.0,4,0.1,South,Online,Yes,42.0,1.0,1
+S1121,2026-12-19,Planner,Paper,8.0,5,0.0,East,Cash,Yes,47.0,4.0,7
+S1122,2026-10-14,Binder,Paper,5.0,1,0.05,East,Card,Yes,62.0,5.0,8
+S1123,2026-10-09,Backpack,Bags,32.0,6,0.0,West,Online,No,51.0,4.0,4
+S1124,2026-09-06,Markers,Art,6.5,6,0.05,North,Cash,Yes,33.0,3.0,8
+S1125,2026-11-10,Water Bottle,Accessories,12.0,6,0.1,west ,Cash,No,58.0,4.0,1
+S1126,2026-10-04,Backpack,Bags,32.0,2,0.0,East,Online,No,62.0,4.0,7
+S1127,2026-09-29,Notebook,Paper,4.5,3,0.1,South,Cash,Yes,43.0,1.0,1
+S1128,2026-11-21,Calculator,Electronics,18.0,4,0.05,north,Card,Yes,57.0,1.0,6
+S1129,2026-11-20,Laptop Sleeve,Accessories,22.0,1,0.05,West,Online,No,29.0,3.0,8
+S1130,2026-09-18,Water Bottle,Accessories,12.0,3,0.0, EAST ,Card,Yes,39.0,5.0,4
+S1131,2026-09-16,Laptop Sleeve,Accessories,22.0,1,0.0,west ,Cash,No,55.0,3.0,6
+S1132,2026-09-30,Backpack,Bags,32.0,1,0.0,north,Cash,Yes,24.0,1.0,7
+S1133,2026-12-04,Notebook,Paper,4.5,3,0.0,West,Online,No,57.0,1.0,5
+S1134,2026-10-02,Backpack,Bags,32.0,2,0.0,East,Card,No,61.0,4.0,4
+S1135,2026-10-21,Backpack,Bags,32.0,1,0.05,north,Card,No,64.0,4.0,2
+S1136,2026-09-16,Markers,Art,6.5,6,0.0,west ,Cash,No,22.0,3.0,6
+S1137,2026-09-23,Markers,Art,6.5,1,0.1,West,Cash,No,16.0,2.0,8
+S1138,2026-11-19,Markers,Art,6.5,2,0.0,West,Card,No,33.0,2.0,4
+S1139,2026-11-30,Backpack,Bags,32.0,2,0.1,North,Cash,No,40.0,3.0,4
+S1140,2026-12-13,Water Bottle,Accessories,12.0,4,0.0,West,Card,Yes,41.0,1.0,2
+S1141,2026-11-06,Planner,Paper,8.0,6,0.1, EAST ,Online,Yes,18.0,3.0,3
+S1142,2026-10-04,Planner,Paper,8.0,1,0.1, EAST ,Online,No,48.0,1.0,6
+S1143,2026-10-23,Water Bottle,Accessories,12.0,1,0.1,west ,Card,Yes,40.0,4.0,7
+S1144,2026-09-19,Calculator,Electronics,18.0,2,0.0,north,Cash,No,32.0,4.0,8
+S1145,2026-09-29,Binder,Paper,5.0,1,0.0,west ,Online,No,39.0,5.0,7
+S1146,2026-10-28,Planner,Paper,8.0,1,0.1,North,Cash,No,43.0,2.0,5
+S1147,2026-12-03,Laptop Sleeve,Accessories,22.0,6,0.05,north,Online,Yes,26.0,4.0,1
+S1148,2026-10-02,Laptop Sleeve,Accessories,22.0,2,0.0,South,Online,No,53.0,5.0,2
+S1149,2026-10-14,Laptop Sleeve,Accessories,22.0,4,0.05,East,Online,Yes,65.0,2.0,5
+S1150,2026-09-05,Laptop Sleeve,Accessories,22.0,6,0.0,west ,Cash,Yes,33.0,5.0,6
+S1151,2026-09-06,Planner,Paper,8.0,5,0.0,north,Cash,Yes,52.0,2.0,3
+S1152,2026-11-05,Backpack,Bags,32.0,1,0.05,West,Card,No,18.0,2.0,5
+S1153,2026-12-25,Calculator,Electronics,18.0,3,0.1,west ,Cash,Yes,34.0,3.0,8
+S1154,2026-11-09,Notebook,Paper,4.5,1,0.0,East,Online,No,43.0,5.0,6
+S1155,2026-09-04,Laptop Sleeve,Accessories,22.0,6,0.0,west ,Online,No,55.0,2.0,3
+S1156,2026-11-08,Backpack,Bags,32.0,3,0.0,East,Cash,No,30.0,,8
+S1157,2026-09-15,Notebook,Paper,4.5,6,0.0,South,Card,No,27.0,4.0,3
+S1158,2026-11-23,Notebook,Paper,4.5,3,0.2,north,Online,Yes,59.0,3.0,2
+S1159,2026-10-26,Backpack,Bags,32.0,4,0.1,west ,Card,Yes,29.0,3.0,6
+S1160,2026-10-14,Laptop Sleeve,Accessories,22.0,1,0.05,North,Card,No,25.0,3.0,6
+S1161,2026-09-25,Backpack,Bags,32.0,6,0.0, EAST ,Online,Yes,54.0,3.0,8
+S1162,2026-09-22,Notebook,Paper,4.5,6,0.0,East,Online,No,19.0,2.0,1
+S1163,2026-10-11,Markers,Art,6.5,4,0.2,west ,Online,No,50.0,4.0,6
+S1164,2026-10-25,Notebook,Paper,4.5,2,0.0, EAST ,Online,Yes,38.0,1.0,8
+S1165,2026-11-08,Water Bottle,Accessories,12.0,3,0.0,South,Online,Yes,55.0,2.0,5
+S1166,2026-11-22,Notebook,Paper,4.5,3,0.1,north,Card,No,58.0,3.0,7
+S1167,2026-12-24,Notebook,Paper,4.5,5,0.0,west ,Cash,No,34.0,5.0,1
+S1168,2026-09-04,Backpack,Bags,32.0,2,0.0,South,Cash,Yes,27.0,5.0,1
+S1169,2026-12-22,Notebook,Paper,4.5,4,0.0, EAST ,Online,Yes,24.0,4.0,3
+S1170,2026-11-07,Binder,Paper,5.0,5,0.1,North,Cash,Yes,51.0,1.0,8
+S1171,2026-09-09,Planner,Paper,8.0,2,0.0,South,Online,No,37.0,4.0,7
+S1172,2026-12-14,Laptop Sleeve,Accessories,22.0,5,0.1,South,Card,No,55.0,4.0,6
+S1173,2026-12-12,Water Bottle,Accessories,12.0,4,0.05,West,Card,No,52.0,5.0,2
+S1174,2026-10-05,Planner,Paper,8.0,2,0.0, EAST ,Online,Yes,65.0,4.0,8
+S1175,2026-09-21,Planner,Paper,8.0,1,0.0,North,Online,No,58.0,4.0,8
+S1176,2026-10-07,Water Bottle,Accessories,12.0,6,0.1,North,Card,No,61.0,2.0,4
+S1177,2026-12-07,Planner,Paper,8.0,6,0.0, EAST ,Online,No,61.0,4.0,8
+S1178,2026-12-20,Planner,Paper,8.0,1,0.05,East,Online,Yes,61.0,3.0,2
+S1179,2026-10-06,Laptop Sleeve,Accessories,22.0,4,0.05,north,Cash,Yes,65.0,4.0,6
+S1004,2026-10-01,Backpack,Bags,32.0,2,0.0,west ,Card,No,20.0,1.0,8
+S1025,2026-11-13,Markers,Art,6.5,3,0.05,west ,Cash,Yes,46.0,1.0,7
+S1090,2026-10-25,Planner,Paper,8.0,3,0.05,North,Card,Yes,45.0,4.0,1
+S1140,2026-12-13,Water Bottle,Accessories,12.0,4,0.0,West,Card,Yes,41.0,1.0,2
